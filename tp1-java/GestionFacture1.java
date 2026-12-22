@@ -1,4 +1,4 @@
-public class GestionFacture {
+public class GestionFacture1 {
     public static void main(String[] args) {
         System.out.println("nom du produit " +args[0]);
         double prixuni = Double.parseDouble(args[1]);
